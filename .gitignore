@@ -1,0 +1,20 @@
+.build/
+DerivedData/
+.swiftpm/
+*.ipa
+xcuserdata/
+
+.env
+.env.*
+!.env.example
+*:Zone.Identifier
+__pycache__/
+
+# Uji Warna: foto orang dan warna hasil ukur tidak boleh masuk repo publik ini
+/uji-warna/.venv/
+/uji-warna/*.task
+/uji-warna/**/*.jpg
+/uji-warna/**/*.jpeg
+/uji-warna/**/*.png
+/uji-warna/**/*.heic
+/uji-warna/**/shade.json
